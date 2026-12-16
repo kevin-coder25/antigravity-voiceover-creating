@@ -1,0 +1,24 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+auth.json
+remote_auth.json
+*credentials*.json
+*.pem
+*.key
+
+# Large model weights and generated audio
+*.onnx
+*.bin
+*.wav
+*.mp3
+*.mp4
+segments_*/
+
+# Python / Node / OS
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

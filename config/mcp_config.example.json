@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "kokoro-tts": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--python",
+        "3.12",
+        "--with",
+        "mcp",
+        "~/.local/share/kokoro-tts/kokoro_mcp.py"
+      ]
+    }
+  }
+}
